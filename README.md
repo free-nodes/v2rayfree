@@ -1,4 +1,4 @@
-# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-01 04:58:26  
+# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-01 23:09:30  
 ## 免费节点及订阅地址：
 
 > 优质节点每天实时测速更新，6小时更新一次
@@ -6,26 +6,26 @@
 ### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
 
 ```  
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#%E6%9C%AA%E7%9F%A5%20SS-01%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%E6%9C%AA%E7%9F%A5%20SS-02%20%7C%20free-nodes
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@217.60.57.76:8443?security=reality&type=tcp&packetEncoding=none&sni=glyphs.larchstatic.com&fp=firefox&flow=xtls-rprx-vision&sid=c41e35299956dfb4&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM#%E6%9C%AA%E7%9F%A5%20VLESS-03%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%E6%9C%AA%E7%9F%A5%20SS-04%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#%E6%9C%AA%E7%9F%A5%20SS-05%20%7C%20free-nodes
-vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@37.16.74.45:8443?security=reality&type=xhttp&path=%2Fapi%2Fv6%2Fmedia%2F22154fc8%2F&host=www.marktplaats.nl&packetEncoding=none&sni=www.marktplaats.nl&fp=chrome&sid=1940e849&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&mode=auto#%E6%9C%AA%E7%9F%A5%20VLESS-06%20%7C%20free-nodes
-vless://38308ff1-5aa9-494f-a25a-0f2870d56b3e@leviko-ru0640.shopingggg.ir:443?security=tls&type=grpc&mode=gun&serviceName=mobile.api.Event&packetEncoding=none&sni=vps3.nemnogogo.com&fp=firefox#RU%20VLESS-07%20%7C%20free-nodes
-vmess://eyJ2IjoiMiIsInBzIjoiVVMgVk1FU1MtMDggfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTcyLjI0NS4xMDYuMjM2IiwicG9ydCI6IjUyMDgwIiwiaWQiOiIwNjliNTkwZC04OTViLTQ3MDctYmY3MS03YzIwNGMzZjZlNzciLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwidGxzIjoiIiwicGF0aCI6Ii94IiwiaG9zdCI6ImRvd24tY2RuLmRpbmd0YWxrLmNvbSJ9
-vmess://eyJ2IjoiMiIsInBzIjoiVVMgVk1FU1MtMDkgfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTA3LjE3Mi4xOC4xMzIiLCJwb3J0IjoiNTIwODAiLCJpZCI6IjJjZWRkYzY5LTBmMWEtNDRiMi1iN2IzLWZkNjY3NGMzZmM1OSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Imh0dHAiLCJ0bHMiOiIiLCJwYXRoIjoiLzN4In0=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#%E6%9C%AA%E7%9F%A5%20SS-10%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#%E6%9C%AA%E7%9F%A5%20SS-11%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#%E6%9C%AA%E7%9F%A5%20SS-12%20%7C%20free-nodes
-vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?security=reality&type=tcp&packetEncoding=xudp&sni=ch.primarymaster.online&fp=chrome&flow=xtls-rprx-vision&sid=8b8dd8a1c0c468d3&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-13%20%7C%20free-nodes
-vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?security=reality&type=grpc&mode=gun&serviceName=livestreamcontent&packetEncoding=xudp&sni=node43.lmdscdn.ru&fp=chrome&sid=c5548af15927b698&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-14%20%7C%20free-nodes
-vmess://eyJ2IjoiMiIsInBzIjoi5pyq55+lIFZNRVNTLTE1IHwgZnJlZS1ub2RlcyIsImFkZCI6IjE5NC41OC40NC4xMDYiLCJwb3J0IjoiNDQzIiwiaWQiOiI1OTgzOTVlNi1mNGUzLTQ2ZmEtYmE4NS0wYThlNDhjOWQ2NzciLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6ImNnMWMxMy53YWltYW9qZC5jb20iLCJwYXRoIjoiL2FwaS92MS9ncmFwaHFsIiwiaG9zdCI6ImNnMWMxMy53YWltYW9qZC5jb20ifQ==
-vmess://eyJ2IjoiMiIsInBzIjoiSlAgVk1FU1MtMTYgfCBmcmVlLW5vZGVzIiwiYWRkIjoibGlxemY0ei1nMDUuanAwNS1oNi12bTAuZW50cnkuZnIwNTI4LmFydCIsInBvcnQiOiI0NjQ4NiIsImlkIjoiOGJhMTdiNGItNjAwZi0zNGQxLWIwODItNTQ4YTdiYzA1ZDFlIiwiYWlkIjoiMSIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoiIn0=
-vmess://eyJ2IjoiMiIsInBzIjoiVVMgVk1FU1MtMTcgfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTY2LjEuMTguMjIwIiwicG9ydCI6IjQ0MyIsImlkIjoiNTk4Mzk1ZTYtZjRlMy00NmZhLWJhODUtMGE4ZTQ4YzlkNjc3IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJjZzFjMTYud2FpbWFvamQuY29tIiwicGF0aCI6Ii9hcGkvdjEvZ3JhcGhxbCIsImhvc3QiOiJjZzFjMTYud2FpbWFvamQuY29tIn0=
-vmess://eyJ2IjoiMiIsInBzIjoiSEsgVk1FU1MtMTggfCBmcmVlLW5vZGVzIiwiYWRkIjoibS5jbm1qaW4ubmV0IiwicG9ydCI6IjE2NjIyIiwiaWQiOiJiNDlhZjhjOS0wY2YxLTQyMTItOGVkOC0zNWI3MGQ5ZjJjZjQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsInBhdGgiOiIvIiwiaG9zdCI6IjM0MTZjYmU1N2I3YzUyNzMzNzIxODU5ZDRlMjNiZTM5Lm1vYmdzbGIudGJjYWNoZS5jb20ifQ==
-vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?security=reality&type=tcp&packetEncoding=none&sni=swdist.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=fa514b83&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ#HK%20VLESS-19%20%7C%20free-nodes
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&type=tcp&packetEncoding=none&allowInsecure=1&sni=frames.larchstatic.com&fp=chrome&flow=xtls-rprx-vision&sid=8c5d1aac44870976&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM#%E6%9C%AA%E7%9F%A5%20VLESS-20%20%7C%20free-nodes
+hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@13.143.133.204:443?insecure=1&sni=node.unlocknet.store#DE%20HY2-01%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#%E6%9C%AA%E7%9F%A5%20SS-02%20%7C%20free-nodes
+vmess://eyJ2IjoiMiIsInBzIjoiSlAgVk1FU1MtMDMgfCBmcmVlLW5vZGVzIiwiYWRkIjoidnQ1MGstZzAxLmpwMDUtNjc4Ni12bTAuZW50cnkuZnIwMzA3YS5hcnQiLCJwb3J0IjoiNDY0ODIiLCJpZCI6IjdhNmNiNTliLWZiY2QtM2Y1MC1iNWYyLWEyNTM0MzI2YzRjOCIsImFpZCI6IjEiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6IiJ9
+vmess://eyJ2IjoiMiIsInBzIjoiSlAgVk1FU1MtMDQgfCBmcmVlLW5vZGVzIiwiYWRkIjoiaGh6NHF4cy1nMDQuanAwMy1qNy12bTAuZW50cnkuZnIwNTI4LmFydCIsInBvcnQiOiIyMTU4NCIsImlkIjoiZDY4N2IwMjQtYTVjZi0zNDMzLThkMDYtMWM5OWUyZTI4ODIxIiwiYWlkIjoiMSIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoiaGh6NHF4cy1nMDQuanAwMy1qNy12bTAuZW50cnkuZnIwNTI4LmFydCJ9
+vmess://eyJ2IjoiMiIsInBzIjoiSlAgVk1FU1MtMDUgfCBmcmVlLW5vZGVzIiwiYWRkIjoib3U0NGJ4cy1nMDQuanAwNi1qei12bTAuZW50cnkuZnIwNTI4LmFydCIsInBvcnQiOiIyODc4NiIsImlkIjoiZDY4N2IwMjQtYTVjZi0zNDMzLThkMDYtMWM5OWUyZTI4ODIxIiwiYWlkIjoiMSIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoib3U0NGJ4cy1nMDQuanAwNi1qei12bTAuZW50cnkuZnIwNTI4LmFydCJ9
+vmess://eyJ2IjoiMiIsInBzIjoiSEsgVk1FU1MtMDYgfCBmcmVlLW5vZGVzIiwiYWRkIjoibS5jbm1qaW4ubmV0IiwicG9ydCI6IjE2NjIyIiwiaWQiOiJiNDlhZjhjOS0wY2YxLTQyMTItOGVkOC0zNWI3MGQ5ZjJjZjQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsInBhdGgiOiIvIiwiaG9zdCI6IjM0MTZjYmU1N2I3YzUyNzMzNzIxODU5ZDRlMjNiZTM5Lm1vYmdzbGIudGJjYWNoZS5jb20ifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#DE%20SS-07%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#DE%20SS-08%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#DE%20SS-09%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#DE%20SS-10%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-11%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999?#DE%20SS-12%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#DE%20SS-13%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#DE%20SS-14%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999?#DE%20SS-15%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#DE%20SS-16%20%7C%20free-nodes
+vless://0a3432cd-74b8-413a-896d-f51492b030bc@104.160.44.254:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=portal.citygrainla.com&fp=firefox&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd&type=tcp&headerType=none&host=portal.citygrainla.com&path=%2F#US%20VLESS-17%20%7C%20free-nodes
+vless://2af77824-f83d-4f50-9dd0-560bb6e7cd45@107.172.214.195:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=academy.nvidia.com&fp=firefox&pbk=jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo&type=tcp&headerType=none&host=academy.nvidia.com&path=%2F#US%20VLESS-18%20%7C%20free-nodes
+vless://e9a8144e-5237-488a-afb1-9ca3d8d54c80@152.175.6.229:31884?encryption=none&security=tls&sni=hk010.zestapp778.com&fp=chrome&type=tcp&headerType=none#HK%20VLESS-19%20%7C%20free-nodes
+vless://50a87e21-f0e2-4b53-a787-91adfe748f63@swedenafteraventura.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swedenafteraventura.space&fp=chrome&pbk=TyuIIquHoesD9YwMQJHda0YZ3Hy9Dh123dQ00iGK0QY&type=tcp&headerType=none#US%20VLESS-20%20%7C%20free-nodes
 ```
 
 ### 永久订阅地址 
