@@ -1,4 +1,4 @@
-# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-02 21:40:01  
+# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-04 01:57:01  
 ## 免费节点及订阅地址：
 
 > 优质节点每天实时测速更新，6小时更新一次
@@ -6,22 +6,26 @@
 ### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
 
 ```  
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@217.60.57.76:8443?security=reality&type=tcp&packetEncoding=none&sni=glyphs.larchstatic.com&fp=firefox&flow=xtls-rprx-vision&sid=c41e35299956dfb4&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM#%E6%9C%AA%E7%9F%A5%20VLESS-01%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#DE%20SS-02%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#DE%20SS-03%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#DE%20SS-04%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#DE%20SS-05%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-06%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999?#DE%20SS-07%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#DE%20SS-08%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#DE%20SS-09%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999?#DE%20SS-10%20%7C%20free-nodes
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#DE%20SS-11%20%7C%20free-nodes
-vless://0a3432cd-74b8-413a-896d-f51492b030bc@104.160.44.254:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=portal.citygrainla.com&fp=firefox&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd&type=tcp&headerType=none&host=portal.citygrainla.com&path=%2F#US%20VLESS-12%20%7C%20free-nodes
-vless://2af77824-f83d-4f50-9dd0-560bb6e7cd45@107.172.214.195:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=academy.nvidia.com&fp=firefox&pbk=jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo&type=tcp&headerType=none&host=academy.nvidia.com&path=%2F#US%20VLESS-13%20%7C%20free-nodes
-vless://e9a8144e-5237-488a-afb1-9ca3d8d54c80@152.175.6.229:31884?encryption=none&security=tls&sni=hk010.zestapp778.com&fp=chrome&type=tcp&headerType=none#HK%20VLESS-14%20%7C%20free-nodes
-vless://50a87e21-f0e2-4b53-a787-91adfe748f63@swedenafteraventura.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=swedenafteraventura.space&fp=chrome&pbk=TyuIIquHoesD9YwMQJHda0YZ3Hy9Dh123dQ00iGK0QY&type=tcp&headerType=none#US%20VLESS-15%20%7C%20free-nodes
-vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&sid=0123456789abcdef&type=tcp&headerType=none#SG%20VLESS-16%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%E6%9C%AA%E7%9F%A5%20SS-01%20%7C%20free-nodes
+vless://0bd8c571-79e9-413a-8d82-e59ee8654834@main.novaencrypt.com:443?security=reality&type=grpc&mode=gun&serviceName=api.v1.StreamService&packetEncoding=xudp&sni=main.novaencrypt.com&fp=chrome&sid=a2c90a606765ae2f&pbk=_wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs&encryption=none#DE%20VLESS-02%20%7C%20free-nodes
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@153.56.231.163:443?security=reality&type=tcp&packetEncoding=xudp&sni=fd3bbft.nl22.h1clayd.shop&fp=chrome&flow=xtls-rprx-vision&sid=033233b3381b9dfc&pbk=zeZf6bnLcEpYCIlOEMiJ5o7Owuk3x9JQY7Ue6poH1Ac&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-03%20%7C%20free-nodes
+vless://0bd8c571-79e9-413a-8d82-e59ee8654834@88.216.211.210:443?security=reality&type=grpc&mode=gun&serviceName=api.v1.StreamService&packetEncoding=none&sni=main.novaencrypt.com&fp=firefox&sid=a2c90a606765ae2f&pbk=_wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs#DE%20VLESS-04%20%7C%20free-nodes
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@230f3cg.nl22.h1clayd.shop:443?security=reality&type=grpc&mode=gun&serviceName=d82a55782c0f&packetEncoding=none&sni=230f3cg.nl22.h1clayd.shop&fp=firefox&sid=318f411330b7bdfd&pbk=EEayhttEF7IN1mW93BA8WSrHU_UFW1PfxUCwSR1j-CE#%E6%9C%AA%E7%9F%A5%20VLESS-05%20%7C%20free-nodes
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?security=reality&type=tcp&packetEncoding=none&sni=f309e0t.fi24.h1clayd.shop&fp=ios&flow=xtls-rprx-vision&sid=6fddab1e1e358290&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU#%E6%9C%AA%E7%9F%A5%20VLESS-06%20%7C%20free-nodes
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@a6225ag.nl22.h1clayd.shop:443?security=reality&type=grpc&mode=gun&serviceName=a8925b14bd1b&packetEncoding=none&sni=a6225ag.nl22.h1clayd.shop&fp=firefox&sid=eb65f78c05ca55ff&pbk=IaCHYhMsOQBbiUkDFvSLUP9jCfmkSgfbh2ng_iJHSH8#%E6%9C%AA%E7%9F%A5%20VLESS-07%20%7C%20free-nodes
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@a6225ag.nl22.h1clayd.shop:443?security=reality&type=grpc&mode=gun&serviceName=a8925b14bd1b&packetEncoding=xudp&sni=a6225ag.nl22.h1clayd.shop&fp=firefox&sid=eb65f78c05ca55ff&pbk=IaCHYhMsOQBbiUkDFvSLUP9jCfmkSgfbh2ng_iJHSH8&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-08%20%7C%20free-nodes
+hysteria2://367513f0@142.249.78.7:10696?insecure=1&sni=www.bing.com#US%20HY2-09%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#DE%20SS-10%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#DE%20SS-11%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#DE%20SS-12%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#DE%20SS-13%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-14%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999?#DE%20SS-15%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#DE%20SS-16%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#DE%20SS-17%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999?#DE%20SS-18%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#DE%20SS-19%20%7C%20free-nodes
+vless://0a3432cd-74b8-413a-896d-f51492b030bc@104.160.44.254:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=portal.citygrainla.com&fp=firefox&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd&type=tcp&headerType=none&host=portal.citygrainla.com&path=%2F#US%20VLESS-20%20%7C%20free-nodes
 ```
 
 ### 永久订阅地址 
