@@ -1,4 +1,4 @@
-# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-19 04:24:14  
+# 最新公益免费节点订阅地址每日更新  更新时间 2026-12-19 10:42:25  
 ## 免费节点及订阅地址：
 
 > 优质节点每天实时测速更新，6小时更新一次
@@ -6,7 +6,26 @@
 ### 免费节点列表：(这里最多只显示20个节点，其他免费节点请扫描永久订阅地址)
 
 ```  
-
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.54:19999#GB%20SS-01%20%7C%20free-nodes
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?type=tcp&security=reality&sni=55661dt.nl9.hopnode.icu&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&fp=chrome#GB%20VLESS-02%20%7C%20free-nodes
+vless://166d4362-62c4-4ae4-a8b7-4ccfe808d360@www.visa.com.hk:443?type=ws&security=tls&sni=career-dish-diamond-campbell.trycloudflare.com&path=%2F203a4e795975a9ea&host=career-dish-diamond-campbell.trycloudflare.com#GB%20VLESS-03%20%7C%20free-nodes
+vmess://eyJ2IjoiMiIsInBzIjoiR0IgVk1FU1MtMDQgfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTc4LjkzLjIxMi4xNDEiLCJwb3J0IjoxMTM3MSwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.252:19999#DE%20SS-05%20%7C%20free-nodes
+vmess://eyJ2IjoiMiIsInBzIjoiR0IgVk1FU1MtMDYgfCBmcmVlLW5vZGVzIiwiYWRkIjoiMTc4LjkzLjIxMi4zNSIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
+vless://166d4362-62c4-4ae4-a8b7-4ccfe808d360@cloudflare-ech.com:443?type=ws&security=tls&sni=career-dish-diamond-campbell.trycloudflare.com&path=%2F203a4e795975a9ea&host=career-dish-diamond-campbell.trycloudflare.com#GB%20VLESS-07%20%7C%20free-nodes
+vless://474562b1-efd0-48db-a751-fb34d034da5f@saas.sin.fan:443?type=ws&security=tls&sni=c882303c.fortitude.ccwu.cc&path=%2F&host=c882303c.fortitude.ccwu.cc&fp=chrome&allowInsecure=1#US%20VLESS-08%20%7C%20free-nodes
+vless://55bd4521-3f45-4749-9855-6f37d0140984@188.132.174.143:443?security=reality&type=tcp&sni=c739cet.pl6.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=4fe1be6dc5eb3a59&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI#GB%20VLESS-09%20%7C%20free-nodes
+vless://66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2@79.182.72.116:443?security=reality&type=tcp&sni=4cbbbbt.nl28.hopnode.icu&fp=firefox&sid=fa70d1e471ada5da&pbk=udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ#GB%20VLESS-10%20%7C%20free-nodes
+vless://66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2@79.182.72.116:443?security=reality&type=tcp&allowInsecure=1&sni=4cbbbbt.nl28.hopnode.icu&fp=firefox&sid=fa70d1e471ada5da&pbk=udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ#GB%20VLESS-11%20%7C%20free-nodes
+vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?security=tls&type=ws&path=%2F&host=uk.safebridge.ir&alpn=http%2F1.1&sni=uk.safebridge.ir&fp=random#DE%20VLESS-12%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999?#DE%20SS-13%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#DE%20SS-14%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#DE%20SS-15%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#DE%20SS-16%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#DE%20SS-17%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999?#DE%20SS-18%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#DE%20SS-19%20%7C%20free-nodes
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#DE%20SS-20%20%7C%20free-nodes
 ```
 
 ### 永久订阅地址 
@@ -49,7 +68,7 @@
 
 注：跳转链接可能会 **被墙** ，如多次打开失败，请先使用下面不稳定免费订阅后，再尝试点击链接
 
-**👉[免费、实用的在线工具](https://tools12345.com/zh)**
+**👉[免费、实用的在线工具](https://tools12345.com/zh)** **👉[Shadowrocket 共享账号](https://shareid.tools12345.com)** **👉[游戏、插件、主题等优质资源下载](https://dl.tools12345.com)**
 
 ## Windows、Android、IOS、macOS 全平台客户端
 
@@ -131,5 +150,5 @@
 | **FancySS_arm**               | Merlin   | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/fancyss.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/fancyss.svg) | [GitHub](https://github.com/hq450/fancyss)                   | 配置教程                                                     | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/fancyss-1779243844528-204.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/fancyss-1779243844528-204.svg) |
 | **Merlin Clash**              | Merlin   | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/official-404-C0C0C0.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/official-404-C0C0C0.svg) | [官方文档](https://mcreadme.gitbook.io/mc)                   | 配置教程                                                     | [![img](https://github.com/free-nodes/fanqiang/raw/main/assets/official-404-C0C0C0.svg)](https://github.com/free-nodes/fanqiang/blob/main/assets/official-404-C0C0C0.svg) |
 
-**👉[Shadowrocket 共享账号](https://shareid.tools12345.com)**
+
 
