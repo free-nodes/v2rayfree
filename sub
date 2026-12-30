@@ -1,5 +1,5 @@
 hysteria2://capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8445?sni=vpn.local&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM&insecure=1#GB%20HY2-01%20%7C%20free-nodes
-hysteria2://capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8444?sni=vpn.local&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM&insecure=1#GB%20HY2-02%20%7C%20free-nodes
+hysteria2://582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe@172.104.203.43:31443?sni=api.push.apple.com&obfs=salamander&obfs-password=DuyU1j1JaA426Xyo3yowNl1BWmghYQC2&insecure=1#DE%20HY2-02%20%7C%20free-nodes
 vless://93cd0a98-d0f4-4d4b-87af-e026bdf3d131@151.243.137.69:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=6e2db02bd362b772&pbk=N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI#GB%20VLESS-03%20%7C%20free-nodes
 vless://c41d4411-a8d7-4ac4-83ed-4f0398f171ed@31.76.104.19:2083?security=tls&type=ws&path=%2Fvless-ws&packetEncoding=none&sni=onecloudstream.com&fp=firefox#GB%20VLESS-04%20%7C%20free-nodes
 vless://69d4ab17-6127-4dd2-a5da-b583f29c1993@201.24.113.15:7443?security=tls&type=ws&path=%2Fapi&host=rockdash113.argonaft2.online&sni=rockdash113.argonaft2.online&fp=chrome#GB%20VLESS-05%20%7C%20free-nodes
